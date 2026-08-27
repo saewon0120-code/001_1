@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>전력 공급망 네트워크</title>
+<link rel="stylesheet" href="03_네트워크_전력공급망.css">
+<script src="https://cdn.jsdelivr.net/npm/cytoscape@3.28.1/dist/cytoscape.min.js"></script>
+</head>
+<body>
+<div id="title">전력 공급망 네트워크 (발전소 → 변전소 → 배전소 → 수용가)</div>
+<div id="cy"></div>
+<div id="legend">
+  <div class="item"><span class="swatch" style="background:#22c55e"></span>발전소 (plant)</div>
+  <div class="item"><span class="swatch" style="background:#3b82f6"></span>변전소 (substation)</div>
+  <div class="item"><span class="swatch" style="background:#a855f7"></span>배전소 (distribution)</div>
+  <div class="item"><span class="swatch" style="background:#f59e0b"></span>수용가 (consumer)</div>
+</div>
+<script src="03_네트워크_전력공급망.js"></script>
+</body>
+</html>

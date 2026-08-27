@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>지역별 월별 재생에너지 발전량 히트맵</title>
+<link rel="stylesheet" href="style.css" />
+<script src="https://cdn.jsdelivr.net/npm/@antv/g2plot@2.4.31/dist/g2plot.min.js"></script>
+</head>
+<body>
+  <div class="viz-root">
+    <header class="header">
+      <h1>지역별 · 월별 재생에너지 평균 발전량</h1>
+      <p class="subtitle">색상이 짙을수록 평균 발전량(avg_generation, MWh)이 높은 지역/월입니다.</p>
+    </header>
+
+    <div id="chart-container" class="chart-container"></div>
+
+    <p class="chart-caption">데이터: 05_지역별월별_재생에너지KPI.csv (지역 17개 × 월 12개)</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
